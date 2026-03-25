@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+
+# Environment
+.env
+
+# Sensitive files
+credentials.json
+token.json
+
+# Output files
+*.csv
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Mac
+.DS_Store
